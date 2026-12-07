@@ -37,9 +37,10 @@ Open to Data Engineer roles. Willing to relocate anywhere in India.
 |:--|:--|:--|
 | Databricks Certified Data Engineer Associate | Databricks | Exam Jan 2027 |
 | Microsoft Power BI Data Analyst (PL-300) | Microsoft | Completed |
+| Microsoft Fabric Analytics Engineer (DP-600) | Microsoft | Completed |
 | Data Analysis with Python | IBM, Coursera | Completed |
-| SQL (Advanced) | HackerRank | Completed |
 | Data Modeling | LinkedIn Learning | Completed |
+| SQL (Advanced) | HackerRank | Completed |
 
 <div align="center">
 
